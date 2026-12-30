@@ -1,0 +1,90 @@
+body {
+    background-color: #fff9ed;
+}
+.tryAnotherRecipe-btn {
+    background-color: #ff6900;
+}
+
+.tryAnotherRecipe-btn:hover {
+    background-color: #e65c00;
+}
+.ingredients {
+    background-color: #fff7ed;
+}
+
+.ingredients li::marker {
+    color: #ff6900;
+    font-weight: bold;
+}
+/* marker bt5leni at7km f arqam aw no2at w aghyar fehom bdon ma aghyar al kalam */
+
+.nav-tabs .nav-link {
+    border: none;
+}
+.nav-tabs .nav-link.active {
+    color: #ff6900 ;
+    border-bottom: 3px solid #ff6900;
+}
+.number {
+    background-color: #ff6900;
+    color: white;
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    display: inline-block;
+    text-align: center;
+    margin-right: 10px;
+}
+.ingredients {
+    background-color: #fff7ed;
+    max-height: 300px;
+    overflow-y: auto;
+}
+/* tzbet ertfa3 w y5leha ttmdd 3shan lw wasfa feha mokwnat kteer
+ */
+.instructions {
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.nutrition img {
+    width: 35px;
+    height: 35px;
+    padding: 8px;
+    border-radius: 10px;
+    margin-right: 8px;
+}
+
+.calories-icon {
+    background-color: #ffedd4;
+}
+
+.protein-icon {
+    background-color: #dbeafe;
+}
+
+.carbs-icon {
+    background-color: #fef3c7;
+}
+
+.fat-icon {
+    background-color: #fce7f3;
+}
+
+.fiber-icon {
+    background-color: #dcfce7;
+}
+
+.sodium-icon {
+    background-color: #f3e8ff;
+}
+
+
+.tips p {
+    background-color: #fff7ed;
+    border-left: 4px solid orange;
+}
+
+.tips img {
+    margin-right: 10px;
+}
